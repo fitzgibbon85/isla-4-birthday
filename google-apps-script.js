@@ -44,7 +44,6 @@ function doPost(e) {
       adults,
       children,
       data.attending === "yes" ? (data.childrenNames || "").trim() : "",
-      data.attending === "yes" ? (data.dietary || "").trim() : "",
       (data.notes || "").trim(),
     ]);
 

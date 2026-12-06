@@ -18,9 +18,6 @@
   const syncNote = document.getElementById("sync-note");
   const resetBtn = document.getElementById("rsvp-reset-btn");
 
-  const dietaryInput = document.getElementById("dietary");
-  const dietChips = document.querySelectorAll(".diet-chip");
-
   function syncAttendanceUI() {
     const selected = document.querySelector('input[name="attending"]:checked');
     const isYes = !selected || selected.value === "yes";
@@ -55,30 +52,6 @@
     plus.addEventListener("click", () => {
       const val = Math.min(max, (Number(input.value) || 0) + 1);
       input.value = String(val);
-    });
-  });
-
-  const activeChips = new Set();
-
-  dietChips.forEach((chip) => {
-    chip.addEventListener("click", () => {
-      const tag = chip.dataset.diet;
-      if (activeChips.has(tag)) {
-        activeChips.delete(tag);
-        chip.classList.remove("active");
-      } else {
-        activeChips.add(tag);
-        chip.classList.add("active");
-      }
-
-      const currentParts = dietaryInput.value
-        .split(",")
-        .map((s) => s.trim())
-        .filter(Boolean);
-
-      const chipLabels = Array.from(dietChips).map((c) => c.dataset.diet);
-      const customParts = currentParts.filter((p) => !chipLabels.includes(p));
-      dietaryInput.value = [...Array.from(activeChips), ...customParts].join(", ");
     });
   });
 
@@ -242,7 +215,6 @@
       rows.push(["Adults", String(payload.adults)]);
       rows.push(["Children", String(payload.children)]);
       if (payload.childrenNames) rows.push(["Children's Names", payload.childrenNames]);
-      if (payload.dietary) rows.push(["Dietary Notes", payload.dietary]);
     }
     if (payload.notes) {
       rows.push(["Note", payload.notes]);
@@ -290,7 +262,6 @@
           ? Math.max(0, Number(document.getElementById("children").value || 0))
           : 0;
       const childrenNames = document.getElementById("children-names").value.trim();
-      const dietary = dietaryInput.value.trim();
       const notes = document.getElementById("notes").value.trim();
 
       if (!parentName) {
@@ -319,7 +290,6 @@
         adults,
         children,
         childrenNames: attending === "yes" ? childrenNames : "",
-        dietary: attending === "yes" ? dietary : "",
         notes,
         submittedAt: new Date().toISOString(),
       };
@@ -365,8 +335,6 @@
   if (resetBtn) {
     resetBtn.addEventListener("click", () => {
       form.reset();
-      activeChips.clear();
-      dietChips.forEach((c) => c.classList.remove("active"));
       syncAttendanceUI();
       clearError();
       confirmationBox.hidden = true;
