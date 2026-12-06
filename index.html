@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Isla’s 4th Birthday Party — Sat, Jan 9, 2027 · RSVP</title>
+    <meta
+      name="description"
+      content="Join us to celebrate Isla's 4th Birthday on Saturday, January 9, 2027 at Village Theatre in Danville! All children from Primrose School of Danville and siblings are welcome."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="rainbow-ribbon" aria-hidden="true"></div>
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <!-- Sticky Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" id="brand-home">
+          <span class="brand-mark" aria-hidden="true">4</span>
+          <span>Isla’s 4th Birthday</span>
+        </a>
+        <nav class="nav-links" aria-label="Party sections">
+          <a href="#schedule">Agenda</a>
+          <a href="#rsvp" class="btn-nav" id="nav-rsvp-btn">RSVP</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- 1. Invitation & Key Info -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-card">
+            <div class="hero-artwork-wrap">
+              <img
+                src="assets/hero-unicorn-rainbow.jpg"
+                alt="Watercolor illustration of a pastel unicorn standing on fluffy clouds beneath a soft rainbow surrounded by pink, yellow, and baby blue balloons"
+                class="hero-artwork"
+              />
+            </div>
+
+            <div class="hero-content">
+              <p class="hero-kicker">You’re invited to celebrate</p>
+              <h1 class="hero-title">Isla’s 4th Birthday</h1>
+
+              <div class="hero-meta" aria-label="Event details">
+                <div class="meta-item">
+                  <span class="meta-label">Date</span>
+                  <span class="meta-value">Sat, Jan 9, 2027</span>
+                  <span class="meta-sub">11:00 AM – 2:30 PM</span>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-label">Location</span>
+                  <span class="meta-value">Village Theatre</span>
+                  <span class="meta-sub">233 Front St, Danville</span>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Village+Theatre+233+Front+St+Danville+CA+94526"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="meta-link"
+                  >
+                    Google Maps ↗
+                  </a>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-label">Who’s Invited</span>
+                  <span class="meta-value">Primrose School of Danville</span>
+                  <span class="meta-sub">All children &amp; siblings welcome!</span>
+                </div>
+              </div>
+
+              <div class="hero-actions">
+                <a href="#rsvp" class="btn btn-primary" id="hero-rsvp-btn">
+                  RSVP Now
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-secondary"
+                  id="hero-calendar-btn"
+                  data-calendar-download
+                >
+                  Add to Calendar (.ics)
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Party Agenda & Performer Previews -->
+      <section class="section" id="schedule">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Party Agenda</p>
+            <h2 class="section-title">What’s Happening</h2>
+          </div>
+
+          <div class="schedule-grid">
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-dot dot-pink" aria-hidden="true"></span>
+                <div class="timeline-card">
+                  <span class="timeline-time">11:00 – 11:30 AM</span>
+                  <h3 class="timeline-title">Princess Greeting &amp; Party Magic</h3>
+                  <p class="timeline-desc">
+                    Cinderella and Rapunzel will kick off the celebrations with
+                    facepainting, games, magic and a photo arch.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <span class="timeline-dot dot-peach" aria-hidden="true"></span>
+                <div class="timeline-card">
+                  <span class="timeline-time">11:30 AM – 12:30 PM</span>
+                  <h3 class="timeline-title">Dance Concert (Octopretzel)</h3>
+                  <p class="timeline-desc">
+                    Live music and dance-along concert by local favorite kids’
+                    band, Octopretzel.
+                  </p>
+                  <div class="inline-links">
+                    <button
+                      type="button"
+                      class="mini-link"
+                      id="octopretzel-video-btn"
+                      aria-expanded="false"
+                      data-video-toggle="octopretzel-video-frame"
+                      data-video-id="82Bwj9tJnlA"
+                      data-video-title="Dance Around and Jump Around by Octopretzel"
+                      data-label-closed="▶ Preview Song"
+                    >
+                      ▶ Preview Song
+                    </button>
+                    <a
+                      href="https://www.youtube.com/watch?v=82Bwj9tJnlA"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="mini-link"
+                    >
+                      “Dance Around &amp; Jump Around” ↗
+                    </a>
+                    <a
+                      href="https://open.spotify.com/album/4jdO7UjFrniIBAiWbkOoA6"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="mini-link"
+                    >
+                      Spotify Album ↗
+                    </a>
+                    <a
+                      href="https://www.melitamusic.com/dance-around-and-jump-around-by-octopretzel/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="mini-link"
+                    >
+                      Band Website ↗
+                    </a>
+                  </div>
+                  <div
+                    id="octopretzel-video-frame"
+                    class="video-embed-frame"
+                    hidden
+                  ></div>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <span class="timeline-dot dot-butter" aria-hidden="true"></span>
+                <div class="timeline-card">
+                  <span class="timeline-time">12:30 – 1:00 PM</span>
+                  <h3 class="timeline-title">Pizza Lunch</h3>
+                  <p class="timeline-desc">
+                    Dedicated break for pizza and refreshments!
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <span class="timeline-dot dot-mint" aria-hidden="true"></span>
+                <div class="timeline-card">
+                  <span class="timeline-time">1:00 – 1:45 PM</span>
+                  <h3 class="timeline-title">
+                    Puppet Show: The Tale of the Dragon’s Tail
+                  </h3>
+                  <p class="timeline-desc">
+                    Live on stage performance by Puppet Art Theater — Princess
+                    Penny returns home to solve a funny royal mystery about a
+                    dragon in the hills!
+                  </p>
+                  <div class="inline-links">
+                    <a
+                      href="https://puppetarts.com/puppetshow/tale-of-the-dragons-tail/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="mini-link"
+                    >
+                      About the Show ↗
+                    </a>
+                    <a
+                      href="https://puppetarts.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="mini-link"
+                    >
+                      Puppet Art Theater ↗
+                    </a>
+                  </div>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <span class="timeline-dot dot-lavender" aria-hidden="true"></span>
+                <div class="timeline-card">
+                  <span class="timeline-time">1:45 – 2:30 PM</span>
+                  <h3 class="timeline-title">Sing Happy Birthday, Cake &amp; Goodbyes</h3>
+                  <p class="timeline-desc">
+                    Finish the epic party with singing and cake!
+                  </p>
+                </div>
+              </li>
+            </ol>
+
+            <aside class="schedule-visual">
+              <img
+                src="assets/party-celebration.jpg"
+                alt="Watercolor illustration of a pink princess tiara, golden star magic wand, pastel balloons, acoustic guitar with musical notes, and a smiling green dragon puppet peeking from a pink theater curtain"
+              />
+              <ul class="quick-facts">
+                <li><strong>Parking:</strong> Free public lots &amp; street parking along Front St in downtown Danville.</li>
+                <li><strong>Food:</strong> Pizza lunch, drinks, and cake included.</li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Simplified RSVP Form -->
+      <section class="rsvp-section" id="rsvp">
+        <div class="container">
+          <div class="section-header centered">
+            <p class="section-kicker">Kindly Reply</p>
+            <h2 class="section-title">RSVP for Isla’s 4th Birthday</h2>
+          </div>
+
+          <div class="rsvp-card">
+            <div class="welcome-banner">
+              <strong>Everyone is welcome!</strong> All children from
+              <strong>Primrose School of Danville</strong> are warmly invited,
+              along with <strong>all siblings</strong>.
+            </div>
+
+            <form id="rsvp-form" class="rsvp-form" novalidate>
+              <!-- Attendance Radio Cards -->
+              <div class="field-group">
+                <span class="field-label">Will you be able to join us?</span>
+                <div class="attendance-grid" role="radiogroup" aria-label="Attendance">
+                  <label class="choice-card selected" for="attend-yes">
+                    <input
+                      type="radio"
+                      id="attend-yes"
+                      name="attending"
+                      value="yes"
+                      checked
+                    />
+                    <span class="choice-title">Joyfully Accepts</span>
+                    <span class="choice-sub">Yes, we’ll be there!</span>
+                  </label>
+
+                  <label class="choice-card" for="attend-no">
+                    <input
+                      type="radio"
+                      id="attend-no"
+                      name="attending"
+                      value="no"
+                    />
+                    <span class="choice-title">Regretfully Declines</span>
+                    <span class="choice-sub">Sorry, we can’t make it</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Parent Name & Contact -->
+              <div class="field-row">
+                <div class="field-group">
+                  <label class="field-label" for="parent-name">
+                    Your Name (Parent / Guardian)
+                  </label>
+                  <input
+                    type="text"
+                    id="parent-name"
+                    name="parentName"
+                    class="text-input"
+                    placeholder="e.g., Sarah Chen"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="contact">
+                    Email or Mobile Number
+                  </label>
+                  <input
+                    type="text"
+                    id="contact"
+                    name="contact"
+                    class="text-input"
+                    placeholder="sarah@email.com or (925) 555-0123"
+                    autocomplete="email"
+                    required
+                  />
+                  <p class="field-hint">Used only for party reminders</p>
+                </div>
+              </div>
+
+              <!-- Conditional Attending Details (No Kids' Ages Box) -->
+              <div id="attending-details" class="attending-details">
+                <div class="field-row">
+                  <div class="field-group">
+                    <label class="field-label" for="adults"># of Adults</label>
+                    <div class="stepper">
+                      <button
+                        type="button"
+                        class="stepper-btn"
+                        data-action="decrement"
+                        aria-label="Decrease adults"
+                      >
+                        −
+                      </button>
+                      <input
+                        type="number"
+                        id="adults"
+                        name="adults"
+                        class="stepper-input"
+                        value="1"
+                        min="0"
+                        max="10"
+                      />
+                      <button
+                        type="button"
+                        class="stepper-btn"
+                        data-action="increment"
+                        aria-label="Increase adults"
+                      >
+                        +
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="field-group">
+                    <label class="field-label" for="children">
+                      # of Children <span class="field-optional">(siblings welcome!)</span>
+                    </label>
+                    <div class="stepper">
+                      <button
+                        type="button"
+                        class="stepper-btn"
+                        data-action="decrement"
+                        aria-label="Decrease children"
+                      >
+                        −
+                      </button>
+                      <input
+                        type="number"
+                        id="children"
+                        name="children"
+                        class="stepper-input"
+                        value="1"
+                        min="0"
+                        max="10"
+                      />
+                      <button
+                        type="button"
+                        class="stepper-btn"
+                        data-action="increment"
+                        aria-label="Increase children"
+                      >
+                        +
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="children-names">
+                    Children’s Names
+                  </label>
+                  <input
+                    type="text"
+                    id="children-names"
+                    name="childrenNames"
+                    class="text-input"
+                    placeholder="e.g., Maya &amp; Leo"
+                  />
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="dietary">
+                    Dietary Restrictions or Allergies
+                    <span class="field-optional">(optional)</span>
+                  </label>
+                  <div class="chip-row" aria-label="Quick dietary tags">
+                    <button type="button" class="diet-chip" data-diet="Nut-free">
+                      Nut-free
+                    </button>
+                    <button type="button" class="diet-chip" data-diet="Gluten-free">
+                      Gluten-free
+                    </button>
+                    <button type="button" class="diet-chip" data-diet="Dairy-free">
+                      Dairy-free
+                    </button>
+                    <button type="button" class="diet-chip" data-diet="Vegetarian">
+                      Vegetarian
+                    </button>
+                  </div>
+                  <input
+                    type="text"
+                    id="dietary"
+                    name="dietary"
+                    class="text-input"
+                    placeholder="Tap a tag above or type any allergies"
+                  />
+                </div>
+              </div>
+
+              <!-- Optional Note -->
+              <div class="field-group">
+                <label class="field-label" for="notes">
+                  Note for Isla <span class="field-optional">(optional)</span>
+                </label>
+                <textarea
+                  id="notes"
+                  name="notes"
+                  class="textarea-input"
+                  placeholder="Any birthday wishes or questions?"
+                ></textarea>
+              </div>
+
+              <div id="form-error" class="form-error" role="alert" hidden></div>
+
+              <button
+                type="submit"
+                class="btn btn-primary submit-btn"
+                id="rsvp-submit-btn"
+              >
+                Send RSVP
+              </button>
+            </form>
+
+            <!-- Confirmation View -->
+            <div id="rsvp-confirmation" class="rsvp-confirmation" hidden>
+              <div class="confirm-badge" aria-hidden="true">✓</div>
+              <h3 id="confirm-heading">Hooray — we can’t wait to celebrate with you!</h3>
+              <p id="confirm-subtext"></p>
+              <div id="confirm-summary" class="confirm-summary"></div>
+              <div class="hero-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  data-calendar-download
+                >
+                  Add to Calendar (.ics)
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-secondary"
+                  id="rsvp-reset-btn"
+                >
+                  Submit Another Response
+                </button>
+              </div>
+              <p id="sync-note" class="sync-note"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p><strong>Isla’s 4th Birthday</strong> · Sat, Jan 9, 2027 · Village Theatre, 233 Front St, Danville</p>
+      </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
