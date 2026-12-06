@@ -122,13 +122,13 @@
     canvas.height = window.innerHeight;
 
     const colors = [
-      "#F48FB1",
-      "#F9B07C",
-      "#F4D36C",
-      "#7ECFAE",
-      "#88C4E8",
-      "#BDA4E8",
-      "#D64E8A",
+      "#FF4FA3",
+      "#FF8A4C",
+      "#FFC93C",
+      "#1FD1C3",
+      "#38BDF8",
+      "#9B5DE5",
+      "#E12D82",
     ];
 
     const pieces = Array.from({ length: 85 }, () => ({

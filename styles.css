@@ -4,36 +4,37 @@
    ========================================================================== */
 
 :root {
-  --bg-canvas: #fff9f7;
+  --bg-canvas: #fffbfd;
   --bg-surface: #ffffff;
-  --bg-subtle: #fdf5f8;
+  --bg-subtle: #fdf2f9;
 
-  --ink-primary: #331b28;
-  --ink-secondary: #684c5b;
-  --ink-muted: #8f7282;
+  --ink-primary: #241335;
+  --ink-secondary: #5a466b;
+  --ink-muted: #7f6b91;
 
-  --rose-primary: #d64e8a;
-  --rose-hover: #be3a75;
-  --rose-soft: #fde7f1;
-  --rose-border: #f3d2e1;
+  --rose-primary: #e12d82;
+  --rose-hover: #c31e6d;
+  --rose-soft: #fde8f4;
+  --rose-border: #f0cce3;
 
-  --pastel-pink: #f48fb1;
-  --pastel-peach: #f9b07c;
-  --pastel-butter: #f4d36c;
-  --pastel-mint: #7ecfae;
-  --pastel-sky: #88c4e8;
-  --pastel-lavender: #bda4e8;
+  --pastel-pink: #ff4fa3;
+  --pastel-peach: #ff8a4c;
+  --pastel-butter: #ffc93c;
+  --pastel-mint: #1fd1c3;
+  --pastel-sky: #38bdf8;
+  --pastel-lavender: #9b5de5;
 
-  --radius-sm: 10px;
-  --radius-md: 16px;
-  --radius-lg: 24px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
   --radius-pill: 999px;
 
-  --shadow-soft: 0 12px 32px -14px rgba(124, 46, 84, 0.11);
-  --shadow-card: 0 6px 20px -10px rgba(124, 46, 84, 0.09);
-  --shadow-button: 0 10px 22px -8px rgba(214, 78, 138, 0.4);
+  --shadow-soft: 0 14px 36px -14px rgba(105, 32, 118, 0.14);
+  --shadow-card: 0 8px 22px -10px rgba(105, 32, 118, 0.1);
+  --shadow-button: 0 10px 24px -8px rgba(225, 45, 130, 0.45);
 
-  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-display: "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
   --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
     sans-serif;
 
@@ -58,9 +59,9 @@ body {
   color: var(--ink-primary);
   background-color: var(--bg-canvas);
   background-image:
-    radial-gradient(circle at 12% 6%, rgba(253, 224, 237, 0.65) 0%, transparent 36%),
-    radial-gradient(circle at 88% 16%, rgba(254, 241, 212, 0.48) 0%, transparent 34%),
-    radial-gradient(circle at 82% 76%, rgba(226, 240, 253, 0.42) 0%, transparent 38%);
+    radial-gradient(circle at 10% 6%, rgba(255, 79, 163, 0.12) 0%, transparent 34%),
+    radial-gradient(circle at 90% 14%, rgba(31, 209, 195, 0.11) 0%, transparent 32%),
+    radial-gradient(circle at 84% 74%, rgba(155, 93, 229, 0.1) 0%, transparent 36%);
   line-height: 1.6;
   overflow-x: hidden;
 }
@@ -235,8 +236,8 @@ a:hover {
 }
 
 .hero-artwork-wrap {
-  background: #fdf3ee;
-  aspect-ratio: 16 / 7.5;
+  background: #fdebf4;
+  aspect-ratio: 16 / 8.5;
   overflow: hidden;
 }
 
@@ -244,7 +245,7 @@ a:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 62%;
+  object-position: center 48%;
 }
 
 .hero-content {
@@ -266,9 +267,9 @@ a:hover {
 .hero-title {
   margin: 0 0 18px;
   font-family: var(--font-display);
-  font-size: clamp(2.15rem, 5vw, 3.25rem);
-  font-weight: 600;
-  line-height: 1.08;
+  font-size: clamp(2.2rem, 5vw, 3.3rem);
+  font-weight: 700;
+  line-height: 1.06;
   letter-spacing: -0.025em;
   color: var(--ink-primary);
 }
