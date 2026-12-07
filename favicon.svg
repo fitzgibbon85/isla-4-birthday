@@ -1,27 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FF4FA3" />
-      <stop offset="55%" stop-color="#E12D82" />
-      <stop offset="100%" stop-color="#9B5DE5" />
-    </linearGradient>
-    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FF8A4C" />
-      <stop offset="35%" stop-color="#FFC93C" />
-      <stop offset="70%" stop-color="#1FD1C3" />
-      <stop offset="100%" stop-color="#38BDF8" />
-    </linearGradient>
-  </defs>
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" />
-  <rect x="10" y="8" width="44" height="4.5" rx="2.25" fill="url(#rainbow)" />
-  <circle cx="53" cy="18" r="2.2" fill="#FFC93C" />
-  <circle cx="12" cy="51" r="1.8" fill="#1FD1C3" />
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#1B1840" stroke="#F5C542" stroke-width="3" />
+  <path d="M4 14 Q14 21 24 14 Q32 21 40 14 Q50 21 60 14 L60 10 Q60 4 54 4 L10 4 Q4 4 4 10 Z" fill="#C41E3A" />
+  <circle cx="14" cy="52" r="2" fill="#F5C542" />
+  <circle cx="50" cy="52" r="2" fill="#1DB9A6" />
   <text
     x="32"
-    y="44"
+    y="45"
     text-anchor="middle"
     font-family="Outfit, 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-    font-size="27"
+    font-size="25"
     font-weight="800"
     letter-spacing="-0.5"
     fill="#FFFFFF"
