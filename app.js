@@ -127,6 +127,34 @@
     btn.addEventListener("click", downloadCalendarInvite);
   });
 
+  const gcalParams = new URLSearchParams({
+    action: "TEMPLATE",
+    text: "Isla's 4th Birthday — A Celebration of the Theatre",
+    dates: "20270109T190000Z/20270109T223000Z",
+    ctz: "America/Los_Angeles",
+    location: "Village Theatre & Art Gallery, 233 Front St, Danville, CA 94526",
+    details: [
+      "Calling all stars, dancers, and dragon-tamers! Join us for a one-day-only show starring Isla Fitzgibbon.",
+      "",
+      "All children from Primrose School of Danville and all siblings are warmly welcome! (Adult attendance required.)",
+      "",
+      "WHAT'S ON STAGE:",
+      "11:00 – 11:30 AM (Opening Curtain) — Storybook Guests & Lobby Fun: Cinderella and Rapunzel will kick off the celebrations with facepainting and balloon animals.",
+      "11:30 AM – 12:30 PM (Act I) — Live Music & Dance Concert (Octopretzel): Live music and dance-along concert by local favorite kids' band, Octopretzel.",
+      "12:30 – 1:00 PM (Intermission) — Pizza Break",
+      "1:00 – 1:45 PM (Act II) — Puppet Show: The Tale of the Dragon's Tail: Live on stage performance by Puppet Art Theater — Princess Penny returns home to solve a funny royal mystery about a dragon in the hills!",
+      "1:45 – 2:30 PM (Grand Finale) — Sing Happy Birthday, Cake & Goodbyes: Finish the epic party with singing and cake!",
+      "",
+      "Costume Call (Optional): Kids are welcome to come dressed as their favorite character, but should be able to dance around!",
+      "",
+      "Event page & RSVP: https://isla-4-birthday.web.app/",
+    ].join("\n"),
+  });
+  const gcalUrl = `https://calendar.google.com/calendar/render?${gcalParams.toString()}`;
+  document.querySelectorAll("[data-google-calendar]").forEach((link) => {
+    link.href = gcalUrl;
+  });
+
   function launchConfetti() {
     const canvas = document.getElementById("confetti-canvas");
     if (!canvas) return;
