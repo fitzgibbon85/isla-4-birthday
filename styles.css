@@ -630,6 +630,51 @@ a:hover {
   color: var(--ink-primary);
 }
 
+.costume-callout {
+  margin: 14px 0 12px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: var(--stage-navy);
+  color: #ffffff;
+  border: 2px dashed var(--marquee-gold);
+  box-shadow: 0 8px 20px -10px rgba(27, 24, 64, 0.35);
+}
+
+.costume-callout-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.costume-callout-title {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--marquee-gold);
+}
+
+.costume-callout-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: rgba(245, 197, 66, 0.18);
+  color: var(--marquee-gold);
+}
+
+.costume-callout p {
+  margin: 0;
+  font-size: 0.89rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+
 /* RSVP Section */
 .rsvp-section {
   padding: 44px 0 76px;
