@@ -350,7 +350,9 @@
               <div id="attending-details" class="attending-details">
                 <div class="field-row">
                   <div class="field-group">
-                    <label class="field-label" for="adults"># of Adults</label>
+                    <label class="field-label" for="adults">
+                      # of Adults <span class="field-optional">(adult attendance required)</span>
+                    </label>
                     <div class="stepper">
                       <button
                         type="button"
@@ -366,7 +368,7 @@
                         name="adults"
                         class="stepper-input"
                         value="1"
-                        min="0"
+                        min="1"
                         max="10"
                       />
                       <button

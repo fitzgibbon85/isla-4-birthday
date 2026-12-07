@@ -278,8 +278,8 @@
         return;
       }
 
-      if (attending === "yes" && adults + children === 0) {
-        showError("Please include at least 1 adult or child attending.");
+      if (attending === "yes" && adults < 1) {
+        showError("Please include at least 1 adult (adult attendance is required).");
         return;
       }
 
