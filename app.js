@@ -44,15 +44,28 @@
     const min = Number(input.min || 0);
     const max = Number(input.max || 12);
 
+    function syncStepper() {
+      const clamped = Math.min(max, Math.max(min, Number(input.value) || min));
+      input.value = String(clamped);
+      minus.disabled = clamped <= min;
+      plus.disabled = clamped >= max;
+      minus.style.opacity = minus.disabled ? "0.4" : "1";
+      minus.style.cursor = minus.disabled ? "not-allowed" : "pointer";
+    }
+
     minus.addEventListener("click", () => {
-      const val = Math.max(min, (Number(input.value) || 0) - 1);
-      input.value = String(val);
+      input.value = String((Number(input.value) || min) - 1);
+      syncStepper();
     });
 
     plus.addEventListener("click", () => {
-      const val = Math.min(max, (Number(input.value) || 0) + 1);
-      input.value = String(val);
+      input.value = String((Number(input.value) || min) + 1);
+      syncStepper();
     });
+
+    input.addEventListener("change", syncStepper);
+    input.addEventListener("blur", syncStepper);
+    syncStepper();
   });
 
   document.querySelectorAll("[data-video-toggle]").forEach((btn) => {
