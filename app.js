@@ -68,6 +68,12 @@
     syncStepper();
   });
 
+  function trackEvent(eventName, params) {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", eventName, params || {});
+    }
+  }
+
   document.querySelectorAll("[data-video-toggle]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const targetId = btn.dataset.videoToggle;
@@ -89,11 +95,13 @@
         container.hidden = false;
         btn.setAttribute("aria-expanded", "true");
         btn.textContent = "Hide Preview";
+        trackEvent("preview_video", { video_title: title });
       }
     });
   });
 
   function downloadCalendarInvite() {
+    trackEvent("download_ics_calendar");
     const ics = [
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
@@ -153,6 +161,7 @@
   const gcalUrl = `https://calendar.google.com/calendar/render?${gcalParams.toString()}`;
   document.querySelectorAll("[data-google-calendar]").forEach((link) => {
     link.href = gcalUrl;
+    link.addEventListener("click", () => trackEvent("add_to_google_calendar"));
   });
 
   function launchConfetti() {
@@ -361,6 +370,7 @@
           localStorage.setItem("isla_birthday_rsvps", JSON.stringify(existing));
         }
 
+        trackEvent("rsvp_submitted", { attending: payload.attending });
         renderConfirmation(payload, syncedToSheet);
       } catch (err) {
         showError(
